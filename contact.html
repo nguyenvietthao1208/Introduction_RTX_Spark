@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- [Yêu cầu 1] Cấu trúc chuẩn HTML5. Trang này chỉ chứa NỘI DUNG (article), được nạp vào iframe của index.html -->
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Liên hệ | RTX Spark</title>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="content" data-bg="chip">
+        <section class="hero">
+            <span class="tag">A New Beginning</span>
+            <div class="wrap">
+                <h1>Liên hệ</h1>
+                <p class="hero-sub">Đăng ký cập nhật mở bán &amp; kết nối cùng hệ sinh thái RTX Spark</p>
+                <!-- <p>Đăng ký nhận thông tin.</p> -->
+            </div>
+        </section>
+
+        <!-- Thẻ <article> theo yêu cầu layout: phần duy nhất thay đổi khi chuyển mục -->
+        <article>
+            <section>
+                <h2>Đăng ký nhận thông tin</h2>
+                <!-- Form hoàn chỉnh: fieldset, label, input các loại, textarea, select, thuộc tính -->
+                <form action="#" method="post">
+                    <input type="hidden" name="src" value="rtx-spark">
+
+                    <fieldset>
+                        <legend>Thông tin</legend>
+                        <label for="n">Họ tên</label>
+                        <input type="text" id="n" name="n" placeholder="Nguyễn Văn A" required="">
+                        <label for="m">Mã SV (chỉ đọc)</label>
+                        <input type="text" id="m" value="[MSSV]" readonly="">
+                        <label for="x">Không sửa được</label>
+                        <input type="text" id="x" value="disabled" disabled="">
+                        <label for="f">Ảnh đại diện</label>
+                        <input type="file" id="f" name="f">
+                        <label for="s">Hãng quan tâm</label>
+                        <select id="s" name="s">
+                            <option>ASUS</option>
+                            <option>Dell</option>
+                            <option>HP</option>
+                            <option>Lenovo</option>
+                            <option>Microsoft</option>
+                            <option>MSI</option>
+                        </select>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Lựa chọn</legend>
+                        <label class="choice"><input type="radio" name="r" checked="">Nhận qua email</label>
+                        <label class="choice"><input type="radio" name="r">Nhận qua SMS</label>
+                        <label class="choice"><input type="checkbox" checked="">Đồng ý điều khoản</label>
+                        <label for="t">Ý kiến</label>
+                        <textarea id="t" rows="4" placeholder="Nội dung..."></textarea>
+                    </fieldset>
+                    <div class="form-actions">
+                        <input type="submit" value="Gửi">
+                        <input type="reset" value="Nhập lại">
+                    </div>
+                </form>
+            </section>
+
+            <section>
+                <h2>Bản đồ</h2>
+                <iframe
+                    class="map-frame"
+                    src="https://www.google.com/maps?q=NVIDIA+Headquarters+Santa+Clara&amp;output=embed"
+                    title="Bản đồ NVIDIA"
+                    width="100%"
+                    height="340"
+                    style="border:0;border-radius:10px;display:block"
+                    loading="lazy"
+                ></iframe>
+            </section>
+        </article>
+        <script src="js/content.js"></script>
+    </body>
+</html>

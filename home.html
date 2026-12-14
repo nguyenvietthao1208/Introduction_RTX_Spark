@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<!-- [Yêu cầu 1] Cấu trúc chuẩn HTML5. Trang này chỉ chứa NỘI DUNG (article), được nạp vào iframe của index.html -->
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Trang chủ | RTX Spark</title>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="content" data-bg="chip">
+        <section class="hero hero-tall">
+            <span class="tag">A New Beginning</span>
+            <div class="wrap">
+                <h1>RTX Spark N1X</h1>
+                <p class="hero-sub">Siêu chip AI hợp nhất · Blackwell RTX &amp; Grace CPU</p>
+            </div>
+        </section>
+
+        <!-- Thẻ <article> theo yêu cầu layout: phần duy nhất thay đổi khi chuyển mục -->
+        <article>
+            <section>
+                <h2>Một khởi đầu mới</h2>
+                <!-- Thẻ định dạng văn bản: b, i, em, strong, mark, small, sub, sup -->
+                <p>
+                    Phát triển AI, sáng tạo và chơi game, <strong>tất cả trên cùng một PC Windows</strong>.
+                    <b>NVIDIA <mark>RTX Spark</mark></b> mang đến laptop mỏng nhẹ pin cả ngày và desktop nhỏ
+                    gọn có thể chạy các tác nhân AI (<i>agents</i>) liên tục suốt ngày đêm. Chip được NVIDIA
+                    và Microsoft công bố ngày <em>31/05/2026</em>, ra mắt toàn cầu ngày <em>16/10/2026</em>.
+                    <br><small>Nguồn: NVIDIA.</small>
+                </p>
+                <!-- Số liệu nổi bật (Box Model + box-shadow) -->
+                <div class="stats">
+                    <div class="stat"><b>6.144</b><span>lõi GPU Blackwell RTX</span></div>
+                    <div class="stat"><b>20</b><span>lõi CPU Grace</span></div>
+                    <div class="stat"><b>1 PFLOP</b><span>hiệu suất AI FP4</span></div>
+                    <div class="stat"><b>128 GB</b><span>bộ nhớ hợp nhất</span></div>
+                </div>
+                <!-- Thẻ img + alt (đường dẫn thực tế: images/rtx-spark.jpg) -->
+                <img class="showcase-img" src="images/laptop&minipc.png" alt="Siêu chip NVIDIA RTX Spark">
+            </section>
+
+            <section>
+                <h2>Trí tuệ và sức mạnh trong một chip</h2>
+                <!-- Lưới 2 cột (CSS Grid) giới thiệu 4 thế mạnh chính -->
+                <div class="grid2">
+                    <div class="tile">
+                        <h3>Sinh ra cho tác nhân và trợ lý AI</h3>
+                        <p>
+                            CUDA, nền tảng phần mềm tăng tốc AI được dùng rộng rãi nhất hiện nay, chạy thẳng
+                            trên RTX Spark mà không cần vòng vèo.
+                        </p>
+                    </div>
+                    <div class="tile">
+                        <h3>Pin dùng trọn một ngày</h3>
+                        <p>
+                            Đây là chip RTX tiết kiệm điện nhất từ trước tới nay, mỏng đến mức người dùng gần
+                            như không nhận ra sự hiện diện của nó.
+                        </p>
+                    </div>
+                    <div class="tile">
+                        <h3>Chuẩn cho giới sáng tạo</h3>
+                        <p>
+                            Hàng trăm ứng dụng sáng tạo và công cụ AI được RTX cùng bộ công cụ
+                            <a href="https://www.nvidia.com/en-us/studio/" target="_blank">NVIDIA Studio</a>
+                            tăng tốc, giúp vô số ý tưởng thành hình.
+                        </p>
+                    </div>
+                    <div class="tile">
+                        <h3>Sẵn sàng cho game</h3>
+                        <p>
+                            Chơi các tựa game mới nhất với công nghệ hàng đầu: dò tia, trọn bộ DLSS, NVIDIA
+                            Reflex và G-SYNC.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Nhìn lại để bước nhảy vọt</h2>
+                <p>
+                    Bạn đã trưởng thành, và chiếc PC của bạn cũng vậy. Từ những bước đột phá về đồ hoạ tới AI
+                    chạy ngay trên máy, hơn 30 năm đổi mới GPU của NVIDIA (tính từ năm <b>1993</b>) đã dẫn tới
+                    sự ra đời của <b>RTX Spark</b>. Câu chuyện còn có lời kể của những người đang định hình
+                    bước tiếp theo.
+                </p>
+                <p><a href="https://www.youtube.com/watch?v=vJvFta7e76E" target="_blank">Xem câu chuyện đằng sau RTX Spark (YouTube)</a></p>
+            </section>
+
+            <section>
+                <h2>Điểm nổi bật</h2>
+                <!-- Danh sách ul/li, ol/li, dl/dt/dd -->
+                <ul>
+                    <li>
+                        <b>Trí tuệ và sức mạnh trong một chip:</b> CPU Grace + GPU Blackwell RTX + bộ nhớ hợp
+                        nhất.
+                    </li>
+                    <li>
+                        <b>Pin cả ngày:</b> chip RTX tiết kiệm điện nhất từ trước đến nay, thiết kế siêu mỏng.
+                    </li>
+                    <li>
+                        <b>Dành cho nhà sáng tạo, nhà phát triển, game thủ</b> và các tác nhân AI chạy cục bộ.
+                    </li>
+                    <li><b>CUDA</b> chạy trực tiếp trên RTX Spark.</li>
+                </ul>
+                <h2>Mốc thời gian</h2>
+                <ol>
+                    <li>31/05/2026: công bố cùng Microsoft.</li>
+                    <li>
+                        16/10/2026: sự kiện ra mắt toàn cầu (Đài Bắc, Seoul, Bắc Kinh, Istanbul, San
+                        Francisco, Berlin).
+                    </li>
+                    <li>Sau đó: hơn 30 máy từ nhiều hãng lần lượt có mặt.</li>
+                </ol>
+                <dl>
+                    <dt>◈ Siêu chip:</dt>
+                        <dd>◇ CPU và GPU nằm chung một chip, dùng chung bộ nhớ hợp nhất.</dd>
+                    <dt>◈ Tác nhân AI:</dt>
+                        <dd>◇ Trợ lý AI cá nhân xử lý công việc ngay trên máy.</dd>
+                    <dt>◈ FP4:</dt>
+                        <dd>◇ Định dạng số chính xác thấp giúp tăng tốc suy luận AI.</dd>
+                </dl>
+            </section>
+
+            <section>
+                <h2>Video giới thiệu</h2>
+                <!-- Đa phương tiện: thẻ video; liên kết trang trong web và link ngoài -->
+                <!-- <video class="media-16x9" controls poster="images/introducingRTX_Spark.png">
+                    <source src="videos/rtx-spark.mp4" type="video/mp4">Trình duyệt không hỗ trợ video.
+                </video> -->
+
+                <iframe class="media-16x9" src="https://drive.google.com/file/d/1KiAXDASqLZ9lQv-WF6SDMcLG2g5xkX-P/preview"
+                    style="border: 0;" allowfullscreen>
+                </iframe>
+                <p>
+                    <a href="https://www.youtube.com/watch?v=_tsiWjmWEZ8" target="_blank">Xem "The PC, Reimagined" (YouTube)</a> ·
+                    <a href="https://www.nvidia.com/vi-vn/products/rtx-spark/" target="_blank">Trang chính thức NVIDIA</a> · <a href="technology.html">Công nghệ cốt lõi →</a>
+                </p>
+            </section>
+
+            <section>
+                <h2>Thư viện video</h2>
+                <!-- Danh sách không thứ tự ul/li: video về RTX Spark -->
+                <ul>
+                    <li>
+                        <a href="https://www.youtube.com/watch?v=_tsiWjmWEZ8" target="_blank">The PC,
+                        Reimagined</a>: từ chỗ chơi trong thế giới của người khác đến tự tạo thế giới của
+                        riêng mình, mọi thứ đã đổi thay, kể cả chiếc PC. Màn giới thiệu RTX Spark như một khởi
+                        đầu mới cho PC Windows.
+                    </li>
+                    <li>
+                        <a href="https://www.youtube.com/watch?v=vJvFta7e76E" target="_blank">A Look Back, a
+                        Leap Forward</a>: hành trình hơn 30 năm đổi mới của NVIDIA dẫn tới RTX Spark.
+                    </li>
+                    <li>
+                        <a href="https://www.youtube.com/watch?v=lFyNu4eBrBE" target="_blank">Jensen Huang và
+                        Satya Nadella bàn về AI cục bộ</a>: cuộc trò chuyện về cách RTX Spark định nghĩa lại
+                        PC Windows cho phát triển AI, sáng tạo và chơi game.
+                    </li>
+                    <li>
+                        <a href="https://youtu.be/nM21x3FFlPE" target="_blank">Your Spark, Your Story</a>:
+                        Allyson Vasquez, từ thuở mày mò mod game đến lúc hoàn thiện bộ cờ vua do ông nội chạm
+                        khắc, kể cách RTX Spark giúp cô hiện thực hoá ý tưởng.
+                    </li>
+                    <li>
+                        <a href="https://www.youtube.com/watch?v=_386RXvrX5w" target="_blank">What are People
+                        Saying About RTX Spark?</a>: những phản hồi đầu tiên từ cộng đồng.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Sự kiện ra mắt toàn cầu 16/10</h2>
+                <p>
+                    NVIDIA tổ chức các buổi ra mắt RTX Spark với demo trực tiếp, hoạt động giải trí và quà
+                    tặng. Không đến được thì bạn có thể xem trực tuyến qua
+                    <a href="https://www.instagram.com/nvidiartxspark/" target="_blank">Instagram</a>.
+                </p>
+
+                <!-- Bảng sự kiện: caption, thead, tbody -->
+                <div class="table-wrap">
+                    <table>
+                        <caption>Các điểm tổ chức ngày 16/10</caption>
+                        <thead>
+                            <tr>
+                                <th>Thành phố</th>
+                                <th>Địa điểm</th>
+                                <th>Giờ địa phương</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Đài Bắc</td>
+                                <td>Muse Garden, số 88 đường Yanchang, quận Xinyi</td>
+                                <td>17:30</td>
+                            </tr>
+                            <tr>
+                                <td>Seoul</td>
+                                <td>COEX East Lobby, 513 Yeongdong-daero, Gangnam-gu</td>
+                                <td>20:00</td>
+                            </tr>
+                            <tr>
+                                <td>Bắc Kinh</td>
+                                <td>JD MALL Beijing Shuangjing Store, số 31 đường Guangqu, quận Triều Dương</td>
+                                <td>20:00</td>
+                            </tr>
+                            <tr>
+                                <td>Istanbul</td>
+                                <td>Vatan Bilgisayar Topkapı, Merkezefendi, Mevlana Cd. số 138, Zeytinburnu</td>
+                                <td>17:00</td>
+                            </tr>
+                            <tr>
+                                <td>San Francisco</td>
+                                <td><a href="https://luma.com/rtx-spark-launch-celebration-SF" target="_blank">Best Buy, 1717 Harrison St</a></td>
+                                <td>10:00 (giờ Thái Bình Dương)</td>
+                            </tr>
+                            <tr>
+                                <td>Berlin</td>
+                                <td><a href="https://luma.com/rtx-spark-launch-celebration" target="_blank">Xperion tại Saturn, Alexanderpl. 3</a></td>
+                                <td>19:00 (giờ Trung Âu)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section>
+                <h2>Tìm Spark của bạn</h2>
+                <p>
+                    Hãy chọn dung lượng bộ nhớ hợp với cách bạn làm việc. Từ phát triển AI đến sáng tạo và
+                    chơi game, mỗi cấu hình RTX Spark phù hợp một quy trình riêng.
+                </p>
+                <p>
+                    <a class="btn" href="https://www.nvidia.com/vi-vn/products/rtx-spark/help-me-choose/" target="_blank">Giúp
+                    tôi lựa chọn</a>
+                    <a class="btn" href="https://build.nvidia.com/rtx-spark" target="_blank">Bắt đầu</a>
+                    <a class="btn" href="contact.html">Nhận email khi có hàng</a>
+                </p>
+            </section>
+        </article>
+        <script src="js/content.js"></script>
+    </body>
+</html>

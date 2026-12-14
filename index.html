@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- [Yêu cầu 1] Cấu trúc chuẩn HTML5. index.html là KHUNG CỐ ĐỊNH: header, nav, aside, footer không đổi; chỉ article (iframe) thay nội dung -->
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>NVIDIA RTX Spark</title>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css?v=3">
+    </head>
+    <body class="shell bg-chip">
+        <div id="scroll-progress" aria-hidden="true"></div>
+        <div class="container">
+            <!-- Thẻ <header> + Thẻ <nav>: Menu ngang (Horizontal) + Menu con Dropdown bằng CSS :hover; target="noidung" mở trang vào iframe -->
+            <header>
+                <div class="wrap bar">
+                    <p class="logo">NVIDIA <b>RTX Spark</b></p>
+                    <nav>
+                        <ul>
+                            <li><a href="home.html" target="noidung">Trang chủ</a></li>
+                            <li><a href="technology.html" target="noidung">Công nghệ</a></li>
+                            <li>
+                                <a href="laptops.html" target="noidung">Laptop ▾</a>
+                                <ul>
+                                    <li><a href="laptops.html#asus" target="noidung">ASUS</a></li>
+                                    <li><a href="laptops.html#dell" target="noidung">Dell</a></li>
+                                    <li><a href="laptops.html#hp" target="noidung">HP</a></li>
+                                    <li><a href="laptops.html#lenovo" target="noidung">Lenovo</a></li>
+                                    <li><a href="laptops.html#microsoft" target="noidung">Microsoft</a></li>
+                                    <li><a href="laptops.html#msi" target="noidung">MSI</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="specs.html" target="noidung">Thông số</a></li>
+                            <li><a href="contact.html" target="noidung">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+
+            <div class="wrap main">
+                <!-- Thẻ <article> bên trái (mở rộng): chứa iframe, chỉ phần này thay đổi theo mục được chọn -->
+                <article>
+                    <iframe id="noidung" name="noidung" title="Nội dung trang" scrolling="no"></iframe>
+                    <!-- src="home.html" -->
+                </article>
+
+                <!-- Thẻ <aside> bên phải + liên kết ngoài -->
+                <aside id="side-right">
+                    <div class="card">
+                        <h2 style="margin-top:0">Liên kết nhanh</h2>
+                        <ul class="vmenu">
+                            <li><a href="https://www.nvidia.com/vi-vn/products/rtx-spark/" target="_blank">Trang chính thức NVIDIA</a></li>
+                            <li><a href="https://www.youtube.com/watch?v=_tsiWjmWEZ8" target="_blank">Video The PC, Reimagined</a></li>
+                            <li><a href="https://www.nvidia.com/vi-vn/products/rtx-spark/specifications/" target="_blank">Thông số đầy đủ</a></li>
+                            <li><a href="https://www.nvidia.com/vi-vn/products/rtx-spark/help-me-choose/" target="_blank">Giúp tôi lựa chọn</a></li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Thẻ <footer>; position: fixed ở nhãn góc phải -->
+            <footer>
+                <div class="wrap"><small>// Nguyễn Việt Thảo // © 2026 Bài tập lớn: Thiết kế và phát triển ứng dụng Web. Nguồn: nvidia.com/vi-vn/products/rtx-spark. Nội dung phục vụ học tập.</small></div>
+            </footer>
+        </div>
+        <div class="fixed" title="Lên đầu trang">RTX Spark</div>
+        <script src="js/main.js?v=3"></script>
+    </body>
+</html>
